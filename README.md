@@ -2,7 +2,7 @@
 
 I build language models for Europe's languages and for the ones with almost no data, and the data and benchmarks that make them useful. Postdoctoral researcher at the University of Siena (DIISM) and AI engineer at YUKAI! and Villanova.AI.
 
-**Open European LLMs.** At Villanova.AI we train open models in Italy for English, Italian, German, Spanish and French: [Villanova2](https://huggingface.co/collections/VillanovaAI/villanova2-6adf59f613d86d7ccbd654fa). I built [Villanova-SFT-2603](https://huggingface.co/datasets/VillanovaAI/villanova-sft-2603), 1.7 million instruction conversations under Apache 2.0, and co-wrote [Multi-SFT](https://arxiv.org/abs/2610.22086).
+**Open European LLMs.** At Villanova.AI we train open models in Italy for English, Italian, German, Spanish and French: [Villanova2](https://huggingface.co/collections/VillanovaAI/villanova2-6adf59f613d86d7ccbd654fa). We built [Villanova-SFT-2603](https://huggingface.co/datasets/VillanovaAI/villanova-sft-2603), 1.7 million instruction conversations under Apache 2.0, and co-wrote [Multi-SFT](https://arxiv.org/abs/2610.22086).
 
 **Benchmarks for languages with little data.** [ArabicSense](https://github.com/KamyarZeinalipour/ArabicSense), [FarSense](https://github.com/KamyarZeinalipour/FarSense), [Shawarma Chats](https://github.com/KamyarZeinalipour/Shawarma-Chats), [PersianMCQ-Instruct](https://github.com/KamyarZeinalipour/Persian_MCQ), [Sindhi reasoning](https://github.com/KamyarZeinalipour/Sindhi-Reasoning), [TalkFa](https://github.com/KamyarZeinalipour/TalkFa).
 
